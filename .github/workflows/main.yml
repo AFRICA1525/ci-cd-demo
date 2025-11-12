@@ -7,7 +7,7 @@ on:
   pull_request:
     branches: [ main ]
 
-я
+
 jobs:
   build:
     runs-on: ubuntu-latest
