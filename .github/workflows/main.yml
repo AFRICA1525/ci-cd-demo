@@ -1,16 +1,15 @@
 name: Python CI
 
-# Когда запускать workflow
+
 on:
   push:
     branches: [ main ]
   pull_request:
     branches: [ main ]
 
-# Jobs — набор задач, которые будут выполняться
+я
 jobs:
   build:
-    # Можно использовать 'ubuntu-latest', 'windows-latest' или 'macos-latest'
     runs-on: ubuntu-latest
 
     steps:
